@@ -47,6 +47,8 @@ I am a **Bioengineer and Physical Engineer** who works where medicine, physics a
 
 Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each one its own product, sharing a common architecture and deployment pipeline.
 
+<div align="center">
+
 | System | What it does |
 |---|---|
 | **PATHSYS** | Pathology case management: reception, diagnosis, approval and result delivery |
@@ -56,6 +58,8 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
 | **Contigo Antioquia** | Public health program dashboard for the department of Antioquia |
 | **SYMPHONY** | Data ingestion hub and shared clinical catalogs that feed the other systems |
 | **FORMS** | Form builder where each form becomes a database table |
+
+</div>
 
 <div align="center">
 
@@ -73,6 +77,8 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
 </div>
 
 ## Tech stack
+
+<div align="center">
 
 <table>
   <tr>
@@ -96,6 +102,8 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
     <td><img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,linux,arch,neovim,bash&perline=8" alt="DevOps and tools" /></td>
   </tr>
 </table>
+
+</div>
 
 ## Contact
 
