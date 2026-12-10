@@ -18,6 +18,10 @@
 
 </div>
 
+<div align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="Contribution calendar of the last year" />
+</div>
+
 ## About me
 
 I am a **Bioengineer and Physical Engineer** who works where medicine, physics and software meet. Day to day I build web systems that hospitals and labs use with real clinical data; in parallel I work on computational neuroscience and AI applied to brain signals and medical images.
@@ -68,59 +72,6 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
 
 </div>
 
-## Featured projects
-
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/Structural_Resonance_Preprocessing"><b>Structural MRI Preprocessing</b></a><br/>
-      <sub>Normalization, filtering, enhancement and skull stripping of structural MRI with FSL.</sub><br/>
-      <img src="https://img.shields.io/badge/-Neuroimaging-203a43?style=flat-square" alt="Neuroimaging" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/EEG-WaveletFilters"><b>EEG Wavelet Filters</b></a><br/>
-      <sub>EEG denoising with wavelet decomposition and thresholding, with visualization of every step.</sub><br/>
-      <img src="https://img.shields.io/badge/-Signal%20processing-203a43?style=flat-square" alt="Signal processing" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/LibriBrian_Competition"><b>LibriBrain Competition</b></a><br/>
-      <sub>Decoding speech-related information from brain recordings for the LibriBrain challenge.</sub><br/>
-      <img src="https://img.shields.io/badge/-Brain%20decoding-203a43?style=flat-square" alt="Brain decoding" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/DICOM2NIFTI"><b>DICOM2NIFTI</b></a><br/>
-      <sub>Scripts to convert DICOM studies into NIfTI volumes ready for analysis.</sub><br/>
-      <img src="https://img.shields.io/badge/-Medical%20imaging-203a43?style=flat-square" alt="Medical imaging" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/Visual_Tracking_Feedback_Control_Python"><b>Visual Tracking and Feedback Control</b></a><br/>
-      <sub>Hand tracking with MediaPipe driving feedback control systems.</sub><br/>
-      <img src="https://img.shields.io/badge/-Computer%20vision-203a43?style=flat-square" alt="Computer vision" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/stm32-course-jurestrepom"><b>STM32 Embedded Course</b></a><br/>
-      <sub>AI companion configuration for a 15-week bare-metal ARM Cortex-M4 university course.</sub><br/>
-      <img src="https://img.shields.io/badge/-Embedded-203a43?style=flat-square" alt="Embedded" />
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/DofusTabs"><b>DofusTabs</b></a><br/>
-      <sub>Windows desktop app to switch between multiple game accounts with keyboard shortcuts.</sub><br/>
-      <img src="https://img.shields.io/badge/-C%23%20%2F%20.NET-203a43?style=flat-square" alt="C# / .NET" />
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/JPDevOpti/Dots-files"><b>Dotfiles</b></a><br/>
-      <sub>Documented Arch Linux + Hyprland setup, reproducible from scratch.</sub><br/>
-      <img src="https://img.shields.io/badge/-Linux-203a43?style=flat-square" alt="Linux" />
-    </td>
-  </tr>
-</table>
-
 ## Tech stack
 
 <table>
@@ -145,15 +96,6 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
     <td><img src="https://skillicons.dev/icons?i=docker,aws,githubactions,git,linux,arch,neovim,bash&perline=8" alt="DevOps and tools" /></td>
   </tr>
 </table>
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=JPDevOpti&show_icons=true&hide_rank=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=c9d1d9" height="165" alt="GitHub stats" />
-<img src="https://streak-stats.demolab.com?user=JPDevOpti&hide_border=true&background=0d1117&ring=38bdf8&fire=38bdf8&currStreakLabel=38bdf8&sideLabels=c9d1d9&currStreakNum=ffffff&sideNums=ffffff&dates=8b949e" height="165" alt="GitHub streak" />
-
-</div>
 
 ## Contact
 
