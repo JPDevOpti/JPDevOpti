@@ -53,24 +53,10 @@ Information systems for the [LIME](https://github.com/UT-LIME-UdeA) lab, each on
 | **DERMOPAT** | Dermatopathology lab workflow, built on the same base as PATHSYS |
 | **FOTODERMA** | Electronic health record for dermatology, with scheduling and clinical photography |
 | **TELESALUD** | Telehealth platform for remote consultations |
-| **Contigo Antioquia** | Public health program dashboard for the department of Antioquia |
+| **CONTIGOANTIOQUIA** | Public health program dashboard for the department of Antioquia |
 | **SYMPHONY** | Data ingestion hub and shared clinical catalogs that feed the other systems |
 | **FORMS** | Form builder where each form becomes a database table |
-
-</div>
-
-<div align="center">
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Celery](https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+| **BIOINVENT** | Biomedical and lab equipment inventory, with maintenance and calibration schedules |
 
 </div>
 
