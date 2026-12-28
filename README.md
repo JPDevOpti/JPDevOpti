@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Juan%20Pablo%20Restrepo&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=Bioengineer%20%C2%B7%20Physical%20Engineer%20%C2%B7%20Full-Stack%20Developer&descAlignY=58&descSize=18" width="100%" alt="Juan Pablo Restrepo" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=170&section=header&text=Juan%20Pablo%20Restrepo&fontColor=ffffff&fontSize=46&fontAlignY=38&desc=Bioengineer%20%C2%B7%20Physical%20Engineer%20%C2%B7%20Full-Stack%20Developer&descAlignY=62&descSize=18" width="100%" alt="Juan Pablo Restrepo" />
 
 <a href="https://github.com/JPDevOpti">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=900&color=38BDF8&center=true&vCenter=true&width=620&lines=Building+clinical+information+systems+at+LIME;Computational+neuroscience%3A+EEG%2C+MRI%2C+fMRI;AI+for+medical+imaging+and+brain+signals;From+bare-metal+STM32+to+the+cloud" alt="Typing SVG" />
 </a>
 
-<br/>
-
 <img src="https://i.imgur.com/ba4CppJ.jpg" alt="Universidad de Antioquia, Hospital Alma Máter, Gruneco and LIME" width="480" />
 
-<br/><br/>
+<br/>
 
 <img src="https://img.shields.io/badge/Universidad%20de%20Antioquia-LIME-1e3a5f?style=flat-square" alt="LIME" />
 <img src="https://img.shields.io/badge/Location-Colombia-1e3a5f?style=flat-square" alt="Colombia" />
